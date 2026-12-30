@@ -2,28 +2,54 @@
 <html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>페인트 피버 개인정보처리방침 | WKH</title>
 <style>body{max-width:43rem;margin:auto;padding:2rem 1.3rem 5rem;font:17px/1.8 system-ui,sans-serif;color:#202940;word-break:keep-all;overflow-wrap:anywhere}h1{font-size:1.8rem;line-height:1.35}h2{font-size:1.25rem;margin:2rem 0 .4rem}a{color:#184fc0}p{margin:.5rem 0}header{border-bottom:3px solid #426de0;padding-bottom:1rem}</style>
-<header>WKH · Paint Fever<h1>페인트 피버: 색 섞기 퍼즐<br>개인정보처리방침</h1>시행일 2026년 12월 27일 · <a href="#en">English</a></header>
+<header>WKH · Paint Fever<h1>페인트 피버: 색 섞기 퍼즐<br>개인정보처리방침</h1>시행일 2026년 12월 30일 · <a href="#en">English</a><br><a href="#delete">데이터 삭제 요청</a> · <a href="#delete-en" lang="en">Request data deletion</a></header>
 <p>WKH가 제공하는 페인트 피버(com.wangkyu.paintfever)는 회원 가입이나 로그인 없이 이용하는 만 13세 이상 대상 게임입니다.</p>
 <h2>게임 진행 정보와 보관 기간</h2>
-<p>그림 진행도, 아이템, 출석, 색 배합과 설정은 이어서 플레이할 수 있도록 기기에 저장합니다. 품질 확인용 플레이·광고·오류 기록은 기기에만 남기며 약 500KB 단위로 최근 두 파일만 보관합니다. WKH는 이 파일들을 자체 서버로 전송하지 않습니다. 앱 데이터 삭제 또는 제거 시 기기의 해당 데이터가 삭제됩니다. 기기 설정에 따라 진행 파일은 Android 백업 및 기기 이전으로 복원될 수 있습니다. 백업은 Google 계정의 백업 설정에서 관리할 수 있습니다.</p>
+<p>그림 진행도, 아이템, 출석, 색 배합과 설정은 이어서 플레이할 수 있도록 기기에 저장합니다. 기기에 남기는 품질 확인용 플레이·광고·오류 기록은 약 500KB씩 최근 두 파일만 보관합니다. 아래의 공유를 켜도 이 기록 파일이나 진행 파일 자체는 Firebase에 보내지 않습니다. 앱 데이터 삭제 또는 제거 시 기기의 해당 데이터가 삭제됩니다. 기기 설정에 따라 진행 파일은 Android 백업 및 기기 이전으로 복원될 수 있습니다. 백업은 Google 계정의 백업 설정에서 관리할 수 있습니다.</p>
+<h2 id="firebase">플레이 및 오류 공유 선택</h2>
+<p>0.2.7부터 게임 난이도와 안정성을 개선하기 위해 Google의 Firebase를 사용합니다. 처음에는 공유가 꺼져 있습니다. ‘게임 개선 돕기’에서 <strong>‘공유하기’</strong>를 선택하면 아래 정보를 Google에 암호화해 전송합니다. <strong>‘공유 안 함’</strong>을 골라도 모든 스테이지를 이용할 수 있습니다.</p>
+<ul>
+<li><strong>Google 애널리틱스</strong>로 앱 실행과 이용 시간, 스테이지 번호와 모드, 시작·완료·재도전·중단, 광고 요청·노출·완료·실패와 보상형 광고가 표시되는 메뉴를 분석합니다. 앱 설치 및 세션 식별자, 앱 버전, 기기 모델, 운영체제, IP 주소에서 추정한 대략적인 지역도 처리할 수 있습니다. 이 분석에서 광고 ID 수집과 맞춤 광고 기능은 꺼 두었습니다.</li>
+<li><strong>Firebase Crashlytics</strong>로 오류, 앱 멈춤과 비정상 종료의 원인을 찾습니다. 오류 유형, 문제가 발생한 코드의 호출 순서, 당시 스테이지와 최근 게임·광고 동작, 앱·기기 상태와 설치 식별자를 처리할 수 있습니다. 게임이 별도로 보내는 오류 보고에서는 원문 메시지와 파일 경로를 제외합니다.</li>
+</ul>
+<p><strong>설정 → 업적 및 개인정보 → 플레이 및 오류 공유</strong>에서 언제든 선택을 바꿀 수 있습니다. 끄면 이후의 분석과 오류 보고를 중지하고, 기기의 분석 데이터를 초기화하며 미전송 오류 보고서 삭제를 요청합니다. 이미 전송된 정보가 곧바로 지워지지는 않습니다. 이 선택은 아래의 광고 개인정보 설정과 별개입니다.</p>
+<p>분석용 사용자 및 이벤트 데이터에는 <a href="https://support.google.com/analytics/answer/7667196?hl=ko">Google 애널리틱스의 보관 설정</a>에 따라 2개월 또는 14개월의 보관 기간이 적용됩니다. 새로 이용하면 사용자 식별자의 보관 기간이 다시 시작될 수 있습니다. 이 기간은 표준 집계 보고서에는 적용되지 않습니다. Crashlytics는 오류 호출 기록, 장애 보고서에서 추출한 정보와 관련 식별자를 90일간 보관한 뒤 운영 및 백업 시스템에서 삭제하는 절차를 시작합니다. 자세한 내용은 <a href="https://firebase.google.com/support/privacy?hl=ko">Firebase 개인정보 보호 안내</a>에서 확인할 수 있습니다.</p>
 <h2>광고와 개인정보 선택</h2>
-<p>이번 개정에서는 광고 제공 업체와 처리할 수 있는 정보의 범위를 추가했습니다. 이전 버전은 Google AdMob을 사용합니다. 0.2.3 버전에서는 Unity Ads, ironSource Ads, Meta Audience Network가 Unity LevelPlay를 통해 배너, 보상형 동영상과 스테이지 사이 전면 광고 입찰에 참여합니다. Google UMP로 광고 동의 선택을 관리합니다.</p>
+<p>0.2.3 이전 버전은 Google AdMob을 사용합니다. 0.2.3부터는 Unity Ads, ironSource Ads, Meta Audience Network가 Unity LevelPlay를 통해 배너, 보상형 동영상과 스테이지 사이 전면 광고 입찰에 참여합니다. Google UMP로 광고 동의 선택을 관리합니다.</p>
 <p>광고 제공, 서비스 작동, 통계 분석, 부정 이용 방지, 오류 진단과 동의 관리를 위해 광고 서비스는 다음 정보를 수집하거나 공유할 수 있습니다. 실제 처리 범위는 앱 버전, 광고 서비스, 지역 및 동의 선택에 따라 달라집니다.</p>
 <ul><li>IP 주소와 이를 통해 추정한 대략적인 위치</li><li>서비스가 부여한 사용자 식별자, 광고 ID, 앱 세트 ID 등 기기 및 관련 식별자</li><li>앱 실행과 사용 시간, 광고 노출·시청·터치 등 이용 기록</li><li>비정상 종료 기록, 성능 및 오류 진단 정보</li></ul>
 <p>이 게임에는 인앱 결제가 없습니다. Unity Ads는 광고 및 분석을 위해 이용 가능한 구매 내역을 수집하고 공유할 수 있다고 안내합니다. 시험 광고나 연동 검사 중에도 광고 서비스에 요청이 전송될 수 있습니다.</p>
 <p>각 업체의 정보 처리, 보관과 삭제 방법은 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 게임 이용자 개인정보처리방침</a>, <a href="https://www.facebook.com/privacy/policy/">Meta 개인정보처리방침</a>과 아래 Google 안내에서 확인하세요.</p>
 <p>적용 지역에서는 게임 내 ‘업적 및 개인정보’의 ‘광고 개인정보 설정’에서 동의 선택을 변경할 수 있습니다. 기기 광고 설정에서 광고 ID를 재설정하거나 삭제할 수 있습니다. Google이 처리하는 정보의 보관 기간과 삭제 방법은 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a> 및 <a href="https://policies.google.com/technologies/partner-sites?hl=ko">파트너 앱 데이터 이용 안내</a>를 참고하세요.</p>
+<h2 id="delete">페인트 피버 데이터 삭제 요청</h2>
+<p><a href="#delete-en" lang="en">Request data deletion in English</a></p>
+<p>앱을 다시 설치하거나 로그인할 필요 없이 WKH에 삭제를 요청할 수 있습니다. <a href="mailto:dhkd7914@gmail.com?subject=Paint%20Fever%20-%20Data%20deletion">dhkd7914@gmail.com</a>으로 제목에 ‘페인트 피버 데이터 삭제 요청’을 쓰고, 삭제를 원하는 정보와 대략적인 이용 시기를 알려 주세요. 비밀번호나 신분증은 보내지 마세요.</p>
+<p>기기에 저장된 진행도와 기록은 Android 설정에서 페인트 피버의 앱 데이터를 지우면 삭제됩니다. 진행도도 함께 사라지니 주의하세요. 앱을 지워도 Google 계정의 백업이나 외부 서비스로 이미 전송된 정보는 별도로 남을 수 있습니다.</p>
+<p>분석·오류 보고·광고 데이터는 위의 보관 및 삭제 기준이 적용됩니다. 게임 계정이 없어 이메일만으로는 설치별 기록을 찾기 어려울 수 있습니다. WKH가 요청 대상과 삭제 가능 범위를 확인하고, Google이나 광고 업체에 직접 요청해야 하는 경우 해당 절차를 안내합니다. 개인과 연결할 수 없는 집계 통계는 개별 삭제 대상에서 제외됩니다.</p>
 <h2>어린이 및 이용자 권리</h2>
 <p>만 13세 미만 어린이를 대상으로 하지 않습니다. 보호자가 자녀의 정보 처리에 관해 우려하는 경우 또는 이용자가 열람·정정·삭제·처리 정지를 요청하려는 경우 아래로 문의하세요. 방침을 변경하면 이 페이지에 변경 내용과 시행일을 안내합니다.</p>
 <p>개인정보 문의 · WKH · <a href="mailto:dhkd7914@gmail.com">dhkd7914@gmail.com</a></p>
 <hr><section id="en" lang="en"><h1>Paint Fever Privacy Policy</h1>
-<p>Effective December 27, 2026. WKH provides Paint Fever for players aged 13 and older. No account or login is required.</p>
-<h2>On your device</h2><p>Progress, items, attendance, color recipes and settings are stored locally to resume play. Local gameplay, ad and error logs rotate between two files of about 500 KB each. WKH does not send these files to its own servers. Clearing app data or uninstalling removes local data. Android backup or device transfer may restore your progress. Manage backups through your Google account.</p>
+<p><a href="#delete-en">Request data deletion</a></p>
+<p>Effective December 30, 2026. WKH provides Paint Fever for players aged 13 and older. No account or login is required.</p>
+<h2>On your device</h2><p>Progress, items, attendance, color recipes and settings are stored locally to resume play. Local gameplay, ad and error logs rotate between two files of about 500 KB each. The local log files and progress files themselves are never uploaded to Firebase, even if you enable sharing below. Clearing app data or uninstalling removes local data. Android backup or device transfer may restore your progress. Manage backups through your Google account.</p>
+<h2 id="firebase-en">Optional usage and crash sharing</h2>
+<p>Starting with version 0.2.7, WKH uses Google’s Firebase to balance stage difficulty and improve stability. Sharing is off by default. If you select <strong>Share</strong> in “Help improve the game,” the following information is sent to Google over encrypted connections. Choose <strong>Don’t share</strong> to play all stages without participating.</p>
+<ul>
+<li><strong>Google Analytics</strong> helps us understand app launches and usage time, stage numbers and modes, starts, completions, retries, pauses and exits, and ad requests, impressions, completions, failures and reward slots. It may also process app installation and session identifiers, app version, device model, operating system and approximate location inferred from your IP address. Advertising ID collection and ad personalization are disabled for this analytics feature.</li>
+<li><strong>Firebase Crashlytics</strong> helps us investigate errors, freezes and crashes. Reports may include the error type, stack trace, stage, recent game and ad events, app and device state and installation identifiers. Custom game error reports omit the original message and file paths.</li>
+</ul>
+<p>You can change your choice at any time under <strong>Settings → Awards &amp; Privacy → Usage &amp; crash sharing</strong>. Turning sharing off stops future analytics and crash reporting, resets local analytics data and requests deletion of unsent crash reports. It does not immediately erase information already sent. Ad privacy choices are separate.</p>
+<p><a href="https://support.google.com/analytics/answer/7667196?hl=en">Google Analytics retention settings</a> allow 2 or 14 months for user and event data in this standard property. New activity may restart the retention period for a user identifier. These limits do not apply to standard aggregate reports. Crashlytics retains crash stack traces, information extracted from minidumps and related identifiers for 90 days before it starts removing them from live systems and backups. See <a href="https://firebase.google.com/support/privacy?hl=en">Firebase privacy and security information</a>.</p>
 <h2>Advertising</h2>
-<p>This update adds advertising providers and describes the data they may process. Earlier versions use Google AdMob. In version 0.2.3, Unity Ads, ironSource Ads and Meta Audience Network can bid through Unity LevelPlay for banners, rewarded videos and interstitial ads between stages. Google UMP manages ad consent choices.</p>
+<p>Versions before 0.2.3 use Google AdMob. From version 0.2.3, Unity Ads, ironSource Ads and Meta Audience Network can bid through Unity LevelPlay for banners, rewarded videos and interstitial ads between stages. Google UMP manages ad consent choices.</p>
 <p>Ad services may collect or share the following information for advertising, app functionality, analytics, fraud prevention, troubleshooting and consent management. What they process depends on the version, service, region and your choices.</p>
 <ul><li>IP address and approximate location inferred from it</li><li>Service-assigned user IDs, advertising ID, app set ID and other device identifiers</li><li>App launches, usage duration, ad impressions, video views and taps</li><li>Crash logs, performance information and diagnostics</li></ul>
 <p>Paint Fever offers no in-app purchases. Unity Ads lists purchase history, when available, among the data it may collect and share for advertising and analytics. Ad tests and integration checks may also send requests to ad services.</p>
 <p>For information about processing, retention and deletion, see the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>, the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a> and the Google links below.</p>
 <p>Where available, use Ad privacy options in Awards &amp; Privacy. Android settings let you reset or delete the advertising ID. See <a href="https://policies.google.com/privacy?hl=en">Google’s privacy policy</a> for retention and deletion, and <a href="https://policies.google.com/technologies/partner-sites?hl=en">Google’s partner data practices</a>.</p>
+<h2 id="delete-en">Request deletion of Paint Fever data</h2>
+<p>Email WKH at <a href="mailto:dhkd7914@gmail.com?subject=Paint%20Fever%20-%20Data%20deletion">dhkd7914@gmail.com</a> with the subject “Paint Fever data deletion.” Describe the data you want deleted and approximately when you played. You can make a request without reinstalling the app or signing in. Please do not send passwords or identity documents.</p>
+<p>Clearing Paint Fever’s app data in Android settings removes local records, including saved progress. Uninstalling the game may leave Google account backups and data previously sent to external services.</p>
+<p>The retention and deletion terms above apply to analytics, crash reports and ad data. Paint Fever has no accounts, so an email address alone may not identify a particular installation. WKH will check which records can be located and deleted and explain how to contact Google or ad providers if a direct request is needed. Aggregate statistics that cannot be linked to an individual cannot be removed per player.</p>
 <h2>Questions and requests</h2><p>This game is not directed to children under 13. Parents with concerns and players seeking access, correction, deletion or restriction can contact WKH at <a href="mailto:dhkd7914@gmail.com">dhkd7914@gmail.com</a>. Updates will appear here with their effective date.</p></section></html>
